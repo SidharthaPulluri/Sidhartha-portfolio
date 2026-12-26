@@ -17,7 +17,7 @@ const siteUrl = selfData.site_url;
 
 export const metadata: Metadata = {
   applicationName: selfData.name,
-  title: selfData.name,
+  title: "Sidhartha Pulluri | AI & Software Engineering Portfolio",
   description:
     "Sidhartha Pulluri is an AI and software engineer building production-minded systems across machine learning, computer vision, NLP, and modern web development.",
   authors: [
