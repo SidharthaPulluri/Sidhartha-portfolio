@@ -21,7 +21,7 @@ export const projectsData = [
     name: "TuneVault | Offline Android Music Player",
     description:
       "Built a native Android music player that finds songs on the device and in selected folders, then organizes albums, playlists, search, and playback in an offline listening experience.",
-    impact: "Shipped an app and download website for listening to a personal music library without an account or streaming service.",
+    impact: "Published a download website with a prototype APK for listening to a personal music library without an account or streaming service.",
     github_link: "",
     demo: "https://tunevault-offline.vercel.app",
     tech: ["Kotlin", "Jetpack Compose", "Media3 / ExoPlayer", "MediaStore", "Material 3"],
@@ -43,15 +43,6 @@ export const projectsData = [
     github_link: "https://github.com/SidharthaPulluri/data-visualisation-tool",
     demo: "https://data-visualisation-tool.vercel.app",
     tech: ["Python", "Flask", "Pandas", "Matplotlib", "Rule-Based Analytics", "Vercel"],
-  },
-  {
-    name: "Sidhartha Utilities | Everyday Web Tools",
-    description:
-      "Built a small hub of free browser tools: a gym interval timer, a Pomodoro timer, a random number generator and a to-do list, plus links to the Data Visualisation Tool and First Move.",
-    impact: "Gave quick everyday tasks fast, responsive pages that work on phones and desktops, with no sign-up.",
-    github_link: "https://github.com/SidharthaPulluri/My-Utilities",
-    demo: "https://sidhartha-utilities.vercel.app",
-    tech: ["HTML", "CSS", "JavaScript", "React", "Vercel"],
   },
   {
     name: "YouTube Shorts Story Generator",
@@ -84,7 +75,7 @@ export const projectsData = [
   {
     name: "Returnly | QR Lost and Found Platform",
     description:
-      "Built and deployed a QR-powered lost-and-found platform that gives owners secure dashboards, persistent item tracking, and finder-friendly recovery flows for real-world item return scenarios.",
+      "Built and deployed a lost-and-found platform with reusable QR tags for bags, luggage, keys, and badges. Owners manage tags from a dashboard, switch on Lost Mode, and read messages from finders who scan the code.",
     impact: "Shipped a live recovery flow that supports real scans, owner actions, and finder submissions in production.",
     github_link: "https://github.com/SidharthaPulluri/Qr-Returnly-site",
     demo: "https://qr-returnly.vercel.app",
@@ -93,17 +84,17 @@ export const projectsData = [
   {
     name: "Sidhartha Utilities | Everyday Web Tools",
     description:
-      "Created a multi-utility web platform with a responsive task manager, REST-backed persistence, and clear create, update, and completion workflows.",
-    impact: "Integrated full-stack task handling into a deployed multi-utility product instead of keeping it as an isolated demo.",
+      "Built a hub of free browser tools: a gym interval timer, a Pomodoro timer, a random number generator, and a full-stack to-do app with create, edit, filter, and completion flows backed by a REST API.",
+    impact: "Brought everyday tools together on one responsive site that needs no sign-up, linked with the Data Visualisation Tool and First Move.",
     github_link: "https://github.com/SidharthaPulluri/My-Utilities",
     demo: "https://sidhartha-utilities.vercel.app",
-    tech: ["React", "Vite", "Node.js", "REST API", "Vercel"],
+    tech: ["JavaScript", "React", "Vite", "Node.js", "REST API", "Vercel"],
   },
   {
     name: "YouTube Shorts Remote Panel",
     description:
-      "Published a browser-based remote panel for the YouTube Shorts workflow, providing a web entry point for the content production tools.",
-    impact: "Made the remote panel accessible through a dedicated website.",
+      "Built a browser control panel for the YouTube Shorts pipeline that starts a one-time run for a set number of videos or an automatic repeating mode, with stop and clear-log controls.",
+    impact: "Made the content pipeline easy to run and watch from anywhere, with its current mode, stage, cycle count, and logs on one page.",
     github_link: "",
     demo: "https://yt-shorts-remote-panel.vercel.app",
     tech: ["Web Application", "Vercel"],
