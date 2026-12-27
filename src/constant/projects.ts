@@ -45,6 +45,15 @@ export const projectsData = [
     tech: ["Python", "Flask", "Pandas", "Matplotlib", "Rule-Based Analytics", "Vercel"],
   },
   {
+    name: "Sidhartha Utilities | Everyday Web Tools",
+    description:
+      "Built a small hub of free browser tools: a gym interval timer, a Pomodoro timer, a random number generator and a to-do list, plus links to the Data Visualisation Tool and First Move.",
+    impact: "Gave quick everyday tasks fast, responsive pages that work on phones and desktops, with no sign-up.",
+    github_link: "https://github.com/SidharthaPulluri/My-Utilities",
+    demo: "https://sidhartha-utilities.vercel.app",
+    tech: ["HTML", "CSS", "JavaScript", "React", "Vercel"],
+  },
+  {
     name: "YouTube Shorts Story Generator",
     description:
       "Built an end-to-end story-to-video pipeline that turns raw text into short-form vertical videos with AI narration, timed captions, and optional YouTube upload preparation for repeatable content production.",
